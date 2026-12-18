@@ -1,4 +1,4 @@
-github.com/akhenakh/sgp4 v1.0.6 h1:s1HQd2Ffsh/NDtG7/kcuH++iEtEbKrmYW53yCnkVtko=
-github.com/akhenakh/sgp4 v1.0.6/go.mod h1:JfAepWD223Cel6uRpzYdip/xijWZ2FT457YFLWy8Md4=
+github.com/akhenakh/sgp4 v1.0.7 h1:X8AxjMMsGqAYq4JWn9j39V+E/P86s4XfPjFKVM+abvo=
+github.com/akhenakh/sgp4 v1.0.7/go.mod h1:JfAepWD223Cel6uRpzYdip/xijWZ2FT457YFLWy8Md4=
 solace.dev/go/messaging v1.10.1 h1:TxmYKKO9Eu2CXAQ0ka2if/zEJ5KWdY6/y0bc4hupVkg=
 solace.dev/go/messaging v1.10.1/go.mod h1:QKqAKqxKX5v0G9PEuRpe9wBNbEuj/ncbrkqsNArT7L0=
